@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:09,119
+Q_ACME also works without QGIS. This tutorial shows the Python library, with its plots and tables, in a Jupyter notebook.
+
+2
+00:00:09,119 --> 00:00:18,280
+Download the repository from GitHub, unzip it, and install the library from its folder. This command also installs Jupyter Lab.
+
+3
+00:00:18,280 --> 00:00:30,199
+Open the example notebook. The first cell sets the paths of the cirque outlines, the DEM, and the results. For your own data, change them here. Press Shift and Enter to run a cell.
+
+4
+00:00:30,199 --> 00:00:35,640
+plot_cirques shows the outlines on the DEM.
+
+5
+00:00:35,640 --> 00:00:45,000
+Each tool is a class: give it the inputs, run it, and save the result. The first tool finds the threshold points. The function plot shows them.
+
+6
+00:00:45,000 --> 00:00:55,119
+The second tool measures the size, the shape, the slope, the aspect and the altitude. It also saves the length and width lines, which the next tool needs.
+
+7
+00:00:55,119 --> 00:01:00,079
+The cirques can be coloured by any field. Here it is H, the height.
+
+8
+00:01:00,079 --> 00:01:05,120
+table returns all metrics as a pandas table, with one row for each cirque.
+
+9
+00:01:05,120 --> 00:01:14,239
+The third tool fits curves to the profiles along the length and the width. We look at two cirques.
+
+10
+00:01:14,239 --> 00:01:22,439
+The fourth tool finds the catchment above every cirque.
+
+11
+00:01:22,439 --> 00:01:28,799
+The last tool separates the floor and the headwall with a slope threshold, and finds tarns.
+
+12
+00:01:28,799 --> 00:01:36,879
+With the option cirque, you see one cirque in detail.
+
+13
+00:01:36,879 --> 00:01:48,599
+save_table writes one table as CSV, Excel, JSON or HTML. save_tables writes one Excel file, with a sheet for each tool and one with all metrics.
+
+14
+00:01:48,599 --> 00:01:56,439
+The notebook, and the lists of all plots and fields, are on GitHub. Please cite the paper of ACME2 if you use Q_ACME.
