@@ -1,12 +1,12 @@
 # PyCirque video tutorials
 
-**Watch the videos: https://yingkui2003.github.io/PyCirque_videos/**
+**Watch the videos: https://openglaciertools.github.io/PyCirque_videos/**
 
 PyCirque measures glacial cirques from their outlines and a DEM, in QGIS or in Python. The PyCirque plugin and library are not public yet. The GitHub downloads mentioned in the videos need access to the private repository.
 
-- [QGIS 1: Threshold points and cirque metrics](https://yingkui2003.github.io/PyCirque_videos/#threshold) (2:33)
-- [QGIS 2: Profiles, catchments, floor and headwall](https://yingkui2003.github.io/PyCirque_videos/#profiles) (2:19)
-- [Python: Jupyter Notebook](https://yingkui2003.github.io/PyCirque_videos/#notebook) (1:57)
+- [QGIS 1: Threshold points and cirque metrics](https://openglaciertools.github.io/PyCirque_videos/#threshold) (2:33)
+- [QGIS 2: Profiles, catchments, floor and headwall](https://openglaciertools.github.io/PyCirque_videos/#profiles) (2:19)
+- [Python: Jupyter Notebook](https://openglaciertools.github.io/PyCirque_videos/#notebook) (1:57)
 
 The MP4 and subtitle files are in this repository.
 
