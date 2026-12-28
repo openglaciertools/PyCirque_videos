@@ -1,63 +1,63 @@
 1
-00:00:00,000 --> 00:00:08,919
-This tutorial shows the other three tools of Q_ACME: the profiles along the axes, the catchments, and the floor and headwall of cirques.
+00:00:00,000 --> 00:00:08,759
+This tutorial shows the other three tools of PyCirque: the profiles along the axes, the catchments, and the floor and headwall of cirques.
 
 2
-00:00:08,919 --> 00:00:16,719
+00:00:08,759 --> 00:00:16,559
 We continue with the same nine cirques. The length and the width lines come from the tool Cirque Metrics, in the first tutorial.
 
 3
-00:00:16,719 --> 00:00:25,199
+00:00:16,559 --> 00:00:25,039
 All tools give a cirque the same number, in the field ID_cirque. If your outlines already have this field, the tools keep your numbers.
 
 4
-00:00:25,199 --> 00:00:34,759
+00:00:25,039 --> 00:00:34,640
 Open Axis Metrics. Choose the outlines, the DEM, the length lines and the width lines.
 
 5
-00:00:34,759 --> 00:00:41,479
+00:00:34,640 --> 00:00:41,359
 Type an output name and run the tool. An Excel file is also possible, if you only need the table.
 
 6
-00:00:41,479 --> 00:00:53,039
+00:00:41,359 --> 00:00:52,920
 The result has the gradient, the amplitude and the closure of the long profile, and the curves that fit it. The field W Quad describes how well a U shape fits the cross profile.
 
 7
-00:00:53,039 --> 00:01:01,960
+00:00:52,920 --> 00:01:01,840
 The next tool, Catchment Metrics, needs only the outlines and the DEM. The DEM must include the whole catchment above the cirques.
 
 8
-00:01:01,960 --> 00:01:10,040
+00:01:01,840 --> 00:01:10,879
 The second output is optional. It saves the catchments as polygons.
 
 9
-00:01:10,040 --> 00:01:20,120
+00:01:10,879 --> 00:01:20,959
 The purple areas are the catchments. The table has two metrics: the highest altitude of the cirque and its catchment, and the area of the cirque in percent of the whole.
 
 10
-00:01:20,120 --> 00:01:29,920
+00:01:20,959 --> 00:01:30,760
 The last tool separates the floor and the headwall. Cells below the slope threshold can be floor. The default of 27 degrees is a good start.
 
 11
-00:01:29,920 --> 00:01:38,239
+00:01:30,760 --> 00:01:39,079
 The other parameters clean up the shape of the floor. They are explained when you hold the mouse over them. Keep the defaults for the first run.
 
 12
-00:01:38,239 --> 00:01:46,120
+00:01:39,079 --> 00:01:46,959
 Besides the cirques with the metrics, the tool can save a raster with the classes, and polygons of the floors and of the tarns.
 
 13
-00:01:46,120 --> 00:01:51,560
+00:01:46,959 --> 00:01:52,400
 Run the analysis. The progress is shown above the console, and Stop ends the run.
 
 14
-00:01:51,560 --> 00:01:57,640
+00:01:52,400 --> 00:01:58,480
 The floors are green, and the tool found two tarns, in blue. The rest of each cirque is the headwall.
 
 15
-00:01:57,640 --> 00:02:09,000
+00:01:58,480 --> 00:02:09,840
 The table has the area, the slope and the elevation of the floor and of the headwall. Compare the result with a map or an image, and change the slope threshold if it does not fit.
 
 16
-00:02:09,000 --> 00:02:18,759
-All tools are also in the Processing Toolbox, where they run in batches and in models. Please cite the paper of ACME2 if you use Q_ACME.
+00:02:09,840 --> 00:02:19,439
+All tools are also in the Processing Toolbox, where they run in batches and in models. Please cite the paper of ACME2 if you use PyCirque.

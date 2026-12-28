@@ -1,67 +1,67 @@
 1
-00:00:00,000 --> 00:00:08,359
-This tutorial shows how to install Q_ACME in QGIS, and how to measure glacial cirques from their outlines and a DEM.
+00:00:00,000 --> 00:00:08,279
+This tutorial shows how to install PyCirque in QGIS, and how to measure glacial cirques from their outlines and a DEM.
 
 2
-00:00:08,359 --> 00:00:18,280
+00:00:08,279 --> 00:00:18,199
 First, install the Python packages. Close QGIS, open the OSGeo4W Shell from the Windows Start menu, and run this command.
 
 3
-00:00:18,280 --> 00:00:29,039
-Then start QGIS. In the menu Plugins, open Manage and Install Plugins, choose Install from ZIP, and select the file Q_ACME_plugin.zip.
+00:00:18,199 --> 00:00:28,679
+Then start QGIS. In the menu Plugins, open Manage and Install Plugins, choose Install from ZIP, and select the file PyCirque_plugin.zip.
 
 4
-00:00:29,039 --> 00:00:42,119
-Q_ACME needs two inputs: the cirque outlines as polygons, and a DEM in a projected coordinate system in metres. The example has nine cirques near Helvellyn, in the English Lake District.
+00:00:28,679 --> 00:00:41,640
+PyCirque needs two inputs: the cirque outlines as polygons, and a DEM in a projected coordinate system in metres. The example has nine cirques near Helvellyn, in the English Lake District.
 
 5
-00:00:42,119 --> 00:00:50,280
-The five tools are in the menu Plugins, Q_ACME. They are also in the Processing Toolbox. We begin with the threshold points.
+00:00:41,640 --> 00:00:49,719
+The five tools are in the menu Plugins, PyCirque. They are also in the Processing Toolbox. We begin with the threshold points.
 
 6
-00:00:50,280 --> 00:00:53,159
+00:00:49,719 --> 00:00:52,600
 Choose the cirque outlines and the DEM.
 
 7
-00:00:53,159 --> 00:01:04,920
+00:00:52,600 --> 00:01:04,359
 The threshold is the lower end of the cirque. The method Mainstream exit finds the place where the main stream leaves the cirque. Midpoint uses the middle of the low section of the outline.
 
 8
-00:01:04,920 --> 00:01:11,959
+00:01:04,359 --> 00:01:11,400
 Type a name for the output. The extension sets the format, here a GeoPackage. Then run the analysis.
 
 9
-00:01:11,959 --> 00:01:15,840
+00:01:11,400 --> 00:01:15,280
 The result is added to the map, with one point for each cirque.
 
 10
-00:01:15,840 --> 00:01:22,760
+00:01:15,280 --> 00:01:22,200
 You can move a point in QGIS if you do not agree with it. The next tool uses the points that you give it.
 
 11
-00:01:22,760 --> 00:01:31,200
+00:01:22,200 --> 00:01:30,680
 Now open Cirque Metrics. It needs the outlines, the DEM, and the threshold points.
 
 12
-00:01:31,200 --> 00:01:39,519
+00:01:30,680 --> 00:01:39,000
 This tool has four outputs: the length lines, the width lines, the contours at the middle altitude, and the cirques with all metrics.
 
 13
-00:01:39,519 --> 00:01:46,959
+00:01:39,000 --> 00:01:46,439
 For a table without a map, the last output can also be a CSV or an Excel file. Run the analysis.
 
 14
-00:01:46,959 --> 00:02:00,359
+00:01:46,439 --> 00:01:59,840
 The length line, in red, begins at the threshold point and divides the cirque into two equal halves. The width line, in blue, crosses it in the middle. The green line is the contour at the middle altitude.
 
 15
-00:02:00,359 --> 00:02:13,879
+00:01:59,840 --> 00:02:13,360
 The attribute table has the metrics of every cirque. L, W and H are the length, the width and the height in metres.
 
 16
-00:02:13,879 --> 00:02:24,319
+00:02:13,360 --> 00:02:23,800
 More fields describe the area and the volume, the closure in plan and profile, the slope, the aspect, and the altitude. The list of all fields is in the guide.
 
 17
-00:02:24,319 --> 00:02:33,560
+00:02:23,800 --> 00:02:33,039
 Here the cirques are coloured by their height, from about 230 to 430 metres. The next tutorial shows the other three tools.
